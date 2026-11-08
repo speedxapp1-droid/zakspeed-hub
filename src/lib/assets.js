@@ -4,7 +4,7 @@
  */
 const modules = import.meta.glob(
   [
-    '../assets/zakspeed-profile.png',
+    '../assets/zakspeed.jpg',
     '../assets/zakspeed-logo.png',
     '../assets/speedx-logo.png',
   ],
@@ -22,7 +22,7 @@ function findAsset(filename) {
 }
 
 export const assets = {
-  profile: findAsset('zakspeed-profile.png'),
+  profile: findAsset('zakspeed.jpg'),
   logo: findAsset('zakspeed-logo.png'),
   speedxLogo: findAsset('speedx-logo.png'),
 }
