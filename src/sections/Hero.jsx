@@ -86,7 +86,7 @@ export default function Hero() {
         </p>
 
         <div
-          className="hero-animate mt-7 flex w-full max-w-md flex-col gap-3 sm:max-w-none sm:flex-row sm:justify-center"
+          className="hero-animate mt-7 flex w-full max-w-md flex-col gap-3 sm:max-w-none sm:flex-row sm:flex-wrap sm:justify-center"
           style={{ animationDelay: '340ms' }}
         >
           <Button href="#content" className="w-full sm:w-auto">
@@ -94,6 +94,9 @@ export default function Hero() {
           </Button>
           <Button href="#collaborate" variant="secondary" className="w-full sm:w-auto">
             Work with me
+          </Button>
+          <Button href="/#coaching" className="w-full sm:w-auto">
+            Explore coaching <ArrowUpRight className="size-4" aria-hidden="true" />
           </Button>
         </div>
 

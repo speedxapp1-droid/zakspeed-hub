@@ -1,0 +1,9 @@
+name = "zakspeed-hub"
+compatibility_date = "2026-12-17"
+pages_build_output_dir = "./dist"
+[[d1_databases]]
+binding = "DB"
+database_name = "zak-fit-pro"
+database_id = "8d885f73-0aeb-4e11-a4b8-bd7c9ef94d94"
+[vars]
+ENABLE_CHECKOUT = "false"

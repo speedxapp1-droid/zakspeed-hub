@@ -105,6 +105,7 @@ export const site = {
     { label: 'About', href: '#about' },
     { label: 'Content', href: '#content' },
     { label: 'SpeedX', href: '#speedx' },
+    { label: 'Coaching', href: '/#coaching' },
     { label: 'Collaborate', href: '#collaborate' },
     { label: 'Contact', href: '#contact' },
   ],
